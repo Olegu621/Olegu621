@@ -13,8 +13,3 @@
 
 В [веб-пульте](https://github.com/Olegu621/OPENSTATION/blob/main/docs/images/08_web_remote_leds.png) можно настроить подсветку и звук с телефона. Для автоматизации есть интеграция с **Home Assistant** через MQTT и Wyoming.
 
-### <img src="./art/bot.svg" width="24" height="24" align="absmiddle" alt="" /> &nbsp;[xlamBOT для Android](https://github.com/Olegu621/xlamBOT-Android--Brawl-Stars--)
-
-Бот для **Brawl Stars** с очередью бойцов и тремя стилями игры. Работает на телефоне без root и ПК.
-
-[Смотреть демо](https://olegu621.github.io/xlamBOT-Android--Brawl-Stars--/watch/) · [Скачать APK](https://github.com/Olegu621/xlamBOT-Android--Brawl-Stars--/releases/latest) · [Установка](https://olegu621.github.io/xlamBOT-Android--Brawl-Stars--/install/)
